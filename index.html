@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Raj Solanki — Senior DevOps &amp; SRE Engineer</title>
-<meta name="description" content="Senior DevOps &amp; SRE engineer, 7+ years on AWS, GCP and Azure. Kubernetes, Terraform, GitOps, observability. CKA. Open to senior remote roles.">
+<meta name="description" content="Senior DevOps &amp; SRE engineer, 7+ years on AWS, GCP and Azure. Kubernetes platforms, GitOps, Terraform, SLOs, DevSecOps, LLM infrastructure. CKA. Open to senior remote roles.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://raj9914.github.io/">
 <meta property="og:title" content="Raj Solanki — Senior DevOps &amp; SRE Engineer">
@@ -14,7 +14,7 @@
 <meta name="theme-color" content="#0b0f14">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://raj9914.github.io/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Raj Solanki","jobTitle":"Senior DevOps & SRE Engineer","address":{"@type":"PostalAddress","addressLocality":"Mumbai","addressCountry":"IN"},"url":"https://raj9914.github.io/","sameAs":["https://github.com/Raj9914","https://linkedin.com/in/Raj-Solanki"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Raj Solanki","jobTitle":"Senior DevOps & SRE Engineer","address":{"@type":"PostalAddress","addressLocality":"Mumbai","addressCountry":"IN"},"url":"https://raj9914.github.io/","sameAs":["https://www.linkedin.com/in/raj-b-solanki-93b5b521b"]}</script>
 <style>
 :root{--bg:#0b0f14;--panel:#0f151c;--line:#1c2530;--text:#d7dee8;--hi:#f3f6fa;--mute:#a9b4c2;--dim:#7d8a9a;--ok:#3ddc84;--ok-text:#7ee2a8;--mono:ui-monospace,SFMono-Regular,"JetBrains Mono",Menlo,Consolas,monospace;--sans:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 *{box-sizing:border-box}
@@ -53,7 +53,7 @@ a.card:hover{border-color:#2f5d45;color:var(--text)}
 .when{font:12px var(--mono);color:var(--dim)}.when.now{color:var(--ok)}
 .card h3{margin:0;font-size:20px;color:var(--hi);font-weight:600}
 .card p{margin:0;font-size:15px;color:var(--mute)}
-.row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px 12px;flex-wrap:wrap}
 .repo{font:500 16px var(--mono);color:var(--hi);overflow-wrap:anywhere}
 .ok{font:11px var(--mono);color:var(--ok);border:1px solid #1f4d33;border-radius:999px;padding:3px 10px;white-space:nowrap}
 .tags{font:12px var(--mono);color:var(--dim)}
@@ -72,7 +72,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;font:13px var(--mono);col
 <header>
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Back to top"><span class="dot" aria-hidden="true"></span>raj@sre:~$</a>
-    <nav aria-label="Sections"><a href="#work">./work</a><a href="#projects">./projects</a><a href="#stack">./stack</a><a href="#contact">./contact</a></nav>
+    <nav aria-label="Sections"><a href="#work">./work</a><a href="#experience">./experience</a><a href="#stack">./stack</a><a href="#contact">./contact</a></nav>
   </div>
 </header>
 <main id="top" class="wrap">
@@ -80,59 +80,72 @@ footer{border-top:1px solid var(--line);padding:24px 0;font:13px var(--mono);col
     <div>
       <div class="status">● status: open to senior remote roles · Mumbai, India</div>
       <h1>Raj Solanki<br><span>keeps production boring.</span></h1>
-      <p class="lead">Senior DevOps &amp; SRE engineer. 7+ years running mission-critical infrastructure on AWS, GCP and Azure. Kubernetes first, everything as code, zero-downtime releases.</p>
-      <div class="cta"><a class="btn primary" href="#projects">See the systems</a><a class="btn ghost" href="#contact">Get in touch</a></div>
+      <p class="lead">Senior SRE &amp; DevOps engineer, 7+ years on GCP, AWS and Azure. I design, build and run production Kubernetes platforms: most recently 15+ microservices across three environments at 99.9%+ availability, for a healthcare platform that handles sensitive health data.</p>
+      <div class="cta"><a class="btn primary" href="#work">See the work</a><a class="btn ghost" href="#contact">Get in touch</a></div>
     </div>
-    <div class="term" role="img" aria-label="Terminal summary: Senior SRE and DevOps, 7 plus years, certifications CKA, AWS Solutions Architect Associate, Terraform Associate; 75 plus pipelines, 100 plus servers, about 20 percent cloud cost cut, 50 percent less manual ops work.">
+    <div class="term" role="img" aria-label="Terminal summary of impact: 15 plus microservices at 99.9 percent availability, about 40 percent faster deployments, 100 percent of Kubernetes releases on GitOps, 75 plus pipelines, zero critical CVEs in production images, about 20 percent cloud cost cut, 50 percent less manual work across 100 plus servers. Certifications CKA, AWS Solutions Architect Associate, Terraform Associate.">
       <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
 <pre aria-hidden="true"><span class="c">$ kubectl get engineer raj -o wide</span>
 <span class="w">NAME   ROLE            EXP    STATUS</span>
 <span class="w">raj    sr-sre/devops   7y+    </span><span class="g">Ready</span>
 
-<span class="c">$ cat certs.txt</span>
-CKA · AWS SA Associate · Terraform Associate
-
 <span class="c">$ ./impact --summary</span>
-<span class="g">75+</span>   CI/CD pipelines built
-<span class="g">100+</span>  servers under config management
-<span class="g">~20%</span>  cloud cost cut (AWS + Azure)
-<span class="g">50%</span>   less manual ops work (Ansible)</pre>
+<span class="g">99.9%+</span> availability, 15+ services
+<span class="g">~40%</span>   faster deploy lead time
+<span class="g">100%</span>   k8s releases on GitOps
+<span class="g">75+</span>    pipelines with security gates
+<span class="g">0</span>      critical CVEs in prod images
+<span class="g">~20%</span>   AWS + Azure cost cut
+<span class="g">50%</span>    less manual ops, 100+ servers
+
+<span class="c">$ cat certs.txt</span>
+CKA · AWS SA Associate · Terraform Associate</pre>
     </div>
   </div>
 
   <section id="work" aria-labelledby="work-h">
-    <h2 id="work-h" class="label">// Incident-free timeline</h2>
-    <div class="grid3">
-      <article class="card"><div class="when now">Jul 2025 – now</div><h3>Fluent Health</h3><div class="tags">Senior SRE &amp; DevOps · Mumbai</div><p>GKE Autopilot on reusable Terraform modules, ArgoCD GitOps with automated rollback, Falco and Security Command Center runtime security, SLO-driven releases.</p></article>
-      <article class="card"><div class="when">Nov 2021 – Jun 2025</div><h3>Logoinfosoft</h3><div class="tags">Senior SRE &amp; DevOps · Mumbai</div><p>Platforms on GKE, ECS, EKS and AKS; 75+ Jenkins pipelines with SonarQube and Trivy; Ansible across 100+ servers; ~20% AWS and Azure cost cut.</p></article>
-      <article class="card"><div class="when">Sep 2019 – Oct 2021</div><h3>Nascent</h3><div class="tags">DevOps Engineer · Mumbai</div><p>AWS provisioning (EC2, VPC, IAM, S3, RDS), Docker staging, deploy and rollback scripts in Bash and Python, CloudWatch and Zabbix alerting.</p></article>
+    <h2 id="work-h" class="label">// Selected work</h2>
+    <div class="grid2">
+      <article class="card"><div class="row"><span class="repo">gke-autopilot-platform</span><span class="ok">● 99.9%+</span></div><p>Architected the production platform on GKE Autopilot, removing node-level operations, and scaled it to 15+ microservices and APIs across dev, staging and production.</p><div class="tags">gke autopilot · helm · workload identity</div></article>
+      <article class="card"><div class="row"><span class="repo">gitops-delivery</span><span class="ok">● −40% lead time</span></div><p>Deployment architecture on ArgoCD with Git as the source of truth for every environment. Rollback became a declarative, zero-touch operation instead of a manual recovery step.</p><div class="tags">argocd · gitops · automated rollback</div></article>
+      <article class="card"><div class="row"><span class="repo">ai-remediation-service</span><span class="ok">● approve in Slack</span></div><p>An in-house service that takes new Security Command Center findings and Prometheus alerts, works out a fix and opens a pull request, with a Slack message to approve or reject. It also right-sizes pods from two weeks of usage, which cuts GKE Autopilot spend directly.</p><div class="tags">scc · prometheus · llm · slack · cost</div></article>
+      <article class="card"><div class="row"><span class="repo">terraform-terramate</span><span class="ok">● change-based plans</span></div><p>Reusable multi-environment Terraform modules for every GCP project, organized into Terramate stacks. On each pull request, only the changed stacks are planned and posted for review, so runs are faster and surprise changes stay out of production.</p><div class="tags">terraform · terramate · ci plan previews</div></article>
+      <article class="card"><div class="row"><span class="repo">llm-infra-gcp</span><span class="ok">● running</span></div><p>GCP infrastructure for LLM and inference workloads: Vertex AI, Cloud Run and GPU workload orchestration on Kubernetes, plus agentic AI pipelines that remove toil from recurring platform tasks.</p><div class="tags">vertex ai · cloud run · gpu on k8s</div></article>
+      <article class="card"><div class="row"><span class="repo">health-data-compliance</span><span class="ok">● audit-ready</span></div><p>Platform controls for health-data compliance: encryption at rest and in transit, least-privilege access and audit logging in every GCP project; SAST/DAST in every pipeline, Falco runtime detection, compliance checks in Terraform and CI.</p><div class="tags">falco · scc · sast/dast · iam</div></article>
+      <article class="card"><div class="row"><span class="repo">observability-slos</span><span class="ok">● every service</span></div><p>Observability with Prometheus, Grafana, OpenTelemetry and Cloud Monitoring, and SLI/SLO dashboards that give every production service a measurable reliability target.</p><div class="tags">prometheus · grafana · otel · slo</div></article>
+      <article class="card"><div class="row"><span class="repo">multi-cloud-k8s</span><span class="ok">● millions of req</span></div><p>Resilient container platforms on GKE, EKS, AKS and ECS for production workloads serving millions of requests, with autoscaling and on-premises Kubernetes managed through Rancher.</p><div class="tags">gke · eks · aks · ecs · rancher</div></article>
     </div>
   </section>
 
-  <section id="projects" aria-labelledby="proj-h">
-    <div class="head"><h2 id="proj-h" class="label">// Deployed systems · open source</h2><a class="mono" href="https://github.com/Raj9914">github.com/Raj9914 →</a></div>
-    <div class="grid2">
-      <a class="card" href="https://github.com/Raj9914/k8s-production-blueprints"><div class="row"><span class="repo">k8s-production-blueprints</span><span class="ok">● healthy</span></div><p>Production Kubernetes manifests and Helm charts: HPA v2, PDB, network policies, ArgoCD, Falco, GKE Autopilot.</p><div class="tags">kubernetes · helm · argocd · falco</div></a>
-      <a class="card" href="https://github.com/Raj9914/terraform-aws-infra-modules"><div class="row"><span class="repo">terraform-aws-infra-modules</span><span class="ok">● healthy</span></div><p>Reusable Terraform for AWS: VPC, EKS spot + on-demand, RDS, IAM, S3 remote state with DynamoDB locking.</p><div class="tags">terraform · aws · eks · packer</div></a>
-      <a class="card" href="https://github.com/Raj9914/argocd-gitops-platform"><div class="row"><span class="repo">argocd-gitops-platform</span><span class="ok">● healthy</span></div><p>Multi-cluster ArgoCD: App-of-Apps, ApplicationSets for dev → staging → prod, RBAC, SSO, metric-triggered rollback.</p><div class="tags">argocd · gitops · multi-cluster</div></a>
-      <a class="card" href="https://github.com/Raj9914/observability-stack-setup"><div class="row"><span class="repo">observability-stack-setup</span><span class="ok">● healthy</span></div><p>Prometheus, Grafana dashboards as code, ELK, Alertmanager routing and SLO burn-rate alerts.</p><div class="tags">prometheus · grafana · elk · slo</div></a>
-      <a class="card" href="https://github.com/Raj9914/jenkins-cicd-shared-library"><div class="row"><span class="repo">jenkins-cicd-shared-library</span><span class="ok">● healthy</span></div><p>Shared Groovy library: Docker builds, SonarQube quality gate, Trivy CVE scans, zero-downtime rolling deploys.</p><div class="tags">jenkins · devsecops · trivy</div></a>
-      <a class="card" href="https://github.com/Raj9914/k8s-chaos-load-testing"><div class="row"><span class="repo">k8s-chaos-load-testing</span><span class="ok">● healthy</span></div><p>k6 stress and spike tests, Chaos Mesh pod-kill and latency experiments, OpenTelemetry traces against SLOs.</p><div class="tags">k6 · chaos mesh · opentelemetry</div></a>
-      <a class="card" href="https://github.com/Raj9914/redis-cluster-docker-k8s"><div class="row"><span class="repo">redis-cluster-docker-k8s</span><span class="ok">● healthy</span></div><p>Redis three ways: systemd standalone, Docker Compose with Sentinel failover, Kubernetes StatefulSet with backups.</p><div class="tags">redis · sentinel · statefulset</div></a>
-      <a class="card" href="https://github.com/Raj9914/mongodb-cluster-docker-k8s"><div class="row"><span class="repo">mongodb-cluster-docker-k8s</span><span class="ok">● healthy</span></div><p>MongoDB three ways: systemd standalone, Compose replica set with keyfile auth, Kubernetes StatefulSet with PVC and backups.</p><div class="tags">mongodb · replica set · pvc</div></a>
+  <section id="experience" aria-labelledby="exp-h">
+    <h2 id="exp-h" class="label">// Incident-free timeline</h2>
+    <div class="grid3">
+      <article class="card"><div class="when now">Jul 2025 – now</div><h3>Fluent Health</h3><div class="tags">Senior SRE &amp; DevOps · Mumbai</div><p>Own production reliability end to end. GKE Autopilot platform, ArgoCD GitOps, Terraform + Terramate, LLM infrastructure, AI-driven remediation and right-sizing, SLOs, health-data compliance, Cloud SQL Proxy pattern and ClickHouse automation.</p></article>
+      <article class="card"><div class="when">Nov 2021 – Jun 2025</div><h3>Logoinfosoft</h3><div class="tags">Senior SRE &amp; DevOps · Mumbai</div><p>Multi-cloud platforms on GKE, EKS, AKS and ECS. Terraform framework from scratch across AWS, Azure and GCP. 75+ Jenkins pipelines, 100% GitOps releases, zero critical CVEs, ~20% cost cut, Ansible + Packer golden images for 100+ servers, on-prem to AWS migration, incident management and RCAs.</p></article>
+      <article class="card"><div class="when">Sep 2019 – Oct 2021</div><h3>Nascent</h3><div class="tags">DevOps Engineer · Mumbai</div><p>On-demand disposable staging environments on Docker and EC2; deploy and rollback automation; access governance across AWS, Jenkins and Bitbucket; on-call for production and the payment gateway, shifting traffic between CCAvenue and Paytm during incidents.</p></article>
     </div>
   </section>
 
   <section id="stack" aria-labelledby="stack-h">
     <h2 id="stack-h" class="label">// Stack</h2>
-    <div class="chips"><span>AWS</span><span>GCP</span><span>Azure</span><span>Cloudflare</span><span>Kubernetes</span><span>GKE</span><span>EKS</span><span>AKS</span><span>Helm</span><span>Docker</span><span>Terraform</span><span>Packer</span><span>Ansible</span><span>ArgoCD</span><span>Jenkins</span><span>Azure DevOps</span><span>CodePipeline</span><span>Prometheus</span><span>Grafana</span><span>ELK</span><span>New Relic</span><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>Kafka</span><span>ClickHouse</span><span>Python</span><span>Bash</span><span>Groovy</span><span>HCL</span></div>
+    <div class="grid2">
+      <div class="card"><div class="when">cloud</div><p>GCP (GKE Autopilot, Cloud Run, Vertex AI, Cloud SQL, Pub/Sub, Cloud Armor, Security Command Center) · AWS (EC2, VPC, EKS, ECS, Lambda, RDS, CloudFormation) · Azure · Cloudflare</p></div>
+      <div class="card"><div class="when">platform &amp; delivery</div><p>Kubernetes (GKE, EKS, AKS), ECS, Docker, Helm, Rancher · Terraform, Terramate, Ansible, Packer · Jenkins shared libraries, Argo CD, Azure DevOps, CodePipeline</p></div>
+      <div class="card"><div class="when">reliability &amp; security</div><p>Prometheus, Alertmanager, Grafana, OpenTelemetry, ELK/EFK, Dynatrace, New Relic, PagerDuty · SonarQube, Trivy, Falco, SAST/DAST gates, audit logging</p></div>
+      <div class="card"><div class="when">data, ai &amp; code</div><p>PostgreSQL, MySQL, MongoDB, Redis, ClickHouse, Kafka, Pub/Sub · Vertex AI, LLM and GPU workloads on Kubernetes · Python (Boto3), Bash, Groovy</p></div>
+    </div>
+  </section>
+
+  <section id="certs" aria-labelledby="certs-h">
+    <h2 id="certs-h" class="label">// Certifications &amp; education</h2>
+    <div class="chips"><span>Certified Kubernetes Administrator (CKA) · CNCF</span><span>AWS Certified Solutions Architect – Associate</span><span>HashiCorp Certified: Terraform Associate</span><span>B.Sc. Computer Science · D. Y. Patil Institute of Technology, Pune · 2015–2019</span></div>
   </section>
 
   <section id="contact" class="contact" aria-labelledby="contact-h">
-    <div><h2 id="contact-h">Need someone on call for your platform?</h2><p>Open to senior DevOps, SRE and platform roles. Remote from IST, overlapping EU mornings and US evenings.</p></div>
-    <div class="cta" style="margin-top:0"><a class="btn primary" href="mailto:raj.solanki9913@gmail.com?subject=Hello%20Raj">Email me</a><a class="btn ghost" href="https://linkedin.com/in/Raj-Solanki">LinkedIn</a><a class="btn ghost" href="https://github.com/Raj9914">GitHub</a></div>
+    <div><h2 id="contact-h">Need someone on call for your platform?</h2><p>Open to senior SRE, DevOps and platform roles. Remote from IST, overlapping EU mornings and US evenings.</p></div>
+    <div class="cta" style="margin-top:0"><a class="btn primary" href="mailto:raj.solanki9913@gmail.com?subject=Hello%20Raj">Email me</a><a class="btn ghost" href="https://www.linkedin.com/in/raj-b-solanki-93b5b521b">LinkedIn</a></div>
   </section>
 </main>
-<footer><div class="wrap">Raj Solanki · Senior DevOps &amp; SRE Engineer · Mumbai, India · B.Sc. Computer Science, D.Y. Patil, Pune · no trackers, no cookies</div></footer>
+<footer><div class="wrap">Raj Solanki · Senior DevOps &amp; SRE Engineer · Mumbai, India · no trackers, no cookies</div></footer>
 </body>
 </html>
