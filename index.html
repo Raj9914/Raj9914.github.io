@@ -1,140 +1,151 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Raj Solanki — Senior DevOps & SRE Engineer</title>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raj Solanki — Senior DevOps &amp; SRE Engineer</title>
+<meta name="description" content="Senior DevOps &amp; SRE engineer, 7+ years on AWS, GCP and Azure. Kubernetes platforms, GitOps, Terraform, SLOs, DevSecOps, LLM infrastructure. CKA. Open to senior remote roles.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://raj9914.github.io/">
+<meta property="og:title" content="Raj Solanki — Senior DevOps &amp; SRE Engineer">
+<meta property="og:description" content="7+ years running production on AWS, GCP and Azure. Kubernetes first, everything as code, zero-downtime releases.">
+<meta property="og:image" content="https://raj9914.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0f14">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://raj9914.github.io/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Raj Solanki","jobTitle":"Senior DevOps & SRE Engineer","address":{"@type":"PostalAddress","addressLocality":"Mumbai","addressCountry":"IN"},"url":"https://raj9914.github.io/","sameAs":["https://www.linkedin.com/in/raj-b-solanki-93b5b521b"]}</script>
 <style>
-:root{--bg:#f8f9fc;--bg2:#ffffff;--bg3:#f1f3f8;--border:#e2e6ef;--border2:#cdd3e0;--navy:#0f1c3f;--blue:#1a56db;--blue-lt:#eef3ff;--teal:#0891b2;--teal-lt:#ecfeff;--green:#059669;--green-lt:#ecfdf5;--amber:#d97706;--amber-lt:#fffbeb;--red:#dc2626;--red-lt:#fef2f2;--purple:#7c3aed;--purple-lt:#f5f3ff;--text:#0f1c3f;--text2:#374151;--text3:#6b7280;--text4:#9ca3af;--shadow-sm:0 1px 3px rgba(15,28,63,.07),0 1px 2px rgba(15,28,63,.04);--shadow:0 4px 16px rgba(15,28,63,.08),0 1px 4px rgba(15,28,63,.05);--shadow-lg:0 12px 40px rgba(15,28,63,.12),0 4px 12px rgba(15,28,63,.06);--radius:10px;--font:'Plus Jakarta Sans',sans-serif;--mono:'DM Mono',monospace}
-*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.6;-webkit-font-smoothing:antialiased}
-nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 2.5rem;height:60px;display:flex;align-items:center;justify-content:space-between}
-.nav-brand{display:flex;align-items:center;gap:.75rem}.nav-avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--navy) 0%,var(--blue) 100%);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:.8rem}.nav-name{font-weight:700;font-size:.95rem;color:var(--navy)}.nav-role{font-size:.75rem;color:var(--text3)}
-.nav-links{display:flex;gap:.25rem}.nav-links a{font-size:.8rem;font-weight:500;color:var(--text3);text-decoration:none;padding:.4rem .75rem;border-radius:6px;transition:background .15s,color .15s}.nav-links a:hover{background:var(--bg3);color:var(--navy)}.nav-cta{background:var(--navy)!important;color:#fff!important;padding:.4rem 1rem!important;border-radius:6px!important}.nav-cta:hover{background:var(--blue)!important}
-.hero{background:linear-gradient(160deg,#0f1c3f 0%,#162354 55%,#1a3068 100%);color:#fff;padding:5rem 2.5rem;position:relative;overflow:hidden}.hero::before{content:'';position:absolute;inset:0;background-image:radial-gradient(circle at 20% 55%,rgba(26,86,219,.28) 0%,transparent 50%),radial-gradient(circle at 80% 15%,rgba(8,145,178,.22) 0%,transparent 45%)}
-.hero-inner{max-width:1100px;margin:0 auto;position:relative;z-index:1;display:grid;grid-template-columns:1fr auto;gap:4rem;align-items:center}
-.hero-eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);border-radius:100px;padding:.3rem .9rem .3rem .6rem;font-size:.75rem;font-weight:500;color:rgba(255,255,255,.85);margin-bottom:1.5rem}.hero-dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 8px #22c55e}
-.hero h1{font-size:clamp(2.4rem,5vw,3.8rem);font-weight:800;line-height:1.1;letter-spacing:-.03em;margin-bottom:.75rem}.hero h1 span{color:#60a5fa}
-.hero-sub{font-size:1.05rem;color:rgba(255,255,255,.65);max-width:520px;margin-bottom:2rem}
-.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2.5rem}.hero-badge{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:.35rem .75rem;font-size:.75rem;font-weight:600;color:rgba(255,255,255,.9)}
-.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.65rem 1.4rem;font-family:var(--font);font-size:.85rem;font-weight:600;border-radius:8px;text-decoration:none;transition:all .15s;border:none;cursor:pointer}.btn-white{background:#fff;color:var(--navy)}.btn-white:hover{background:#f0f4ff;transform:translateY(-1px);box-shadow:var(--shadow)}.btn-outline-white{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.3)}.btn-outline-white:hover{background:rgba(255,255,255,.1);transform:translateY(-1px)}
-.hero-stats{display:grid;grid-template-columns:1fr;gap:1.25rem}.hero-stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:1.25rem 1.5rem;text-align:center;min-width:130px}.hero-stat-num{font-size:2rem;font-weight:800;color:#fff;line-height:1}.hero-stat-label{font-size:.72rem;color:rgba(255,255,255,.55);margin-top:.25rem;font-weight:500;letter-spacing:.03em}
-.certs-strip{background:var(--bg2);border-bottom:1px solid var(--border);padding:1.5rem 2.5rem}.certs-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}.certs-label{font-size:.75rem;font-weight:600;color:var(--text3);text-transform:uppercase;letter-spacing:.1em;white-space:nowrap}.certs-divider{width:1px;height:28px;background:var(--border2)}.cert-pill{display:flex;align-items:center;gap:.5rem;padding:.5rem 1rem;background:var(--bg3);border:1px solid var(--border);border-radius:100px;font-size:.78rem;font-weight:600;color:var(--navy);white-space:nowrap}
-.main{max-width:1100px;margin:0 auto;padding:4rem 2.5rem}.two-col{display:grid;grid-template-columns:1fr 340px;gap:2.5rem;align-items:start}
-.sec-eyebrow{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--blue);margin-bottom:.35rem}.sec-title{font-size:1.5rem;font-weight:800;color:var(--navy);letter-spacing:-.02em;margin-bottom:2rem}.sec-title span{color:var(--blue)}.divider{height:1px;background:var(--border);margin:3rem 0}
-.projects-grid{display:grid;grid-template-columns:1fr;gap:1.25rem}
-.proj-card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);transition:box-shadow .2s,transform .2s,border-color .2s}.proj-card:hover{box-shadow:var(--shadow-lg);transform:translateY(-2px);border-color:var(--border2)}
-.proj-card-top{padding:1.25rem 1.25rem .75rem;display:flex;justify-content:space-between;align-items:flex-start;gap:1rem}.proj-icon-wrap{width:40px;height:40px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}
-.ic-blue{background:var(--blue-lt)}.ic-teal{background:var(--teal-lt)}.ic-green{background:var(--green-lt)}.ic-amber{background:var(--amber-lt)}.ic-red{background:var(--red-lt)}.ic-purple{background:var(--purple-lt)}
-.proj-gh-link{display:inline-flex;align-items:center;gap:.3rem;font-family:var(--mono);font-size:.68rem;color:var(--text3);text-decoration:none;padding:.3rem .7rem;border:1px solid var(--border2);border-radius:6px;white-space:nowrap;transition:all .15s}.proj-gh-link:hover{border-color:var(--blue);color:var(--blue);background:var(--blue-lt)}
-.proj-body{padding:0 1.25rem 1.25rem}.proj-name{font-size:.95rem;font-weight:700;color:var(--navy);margin-bottom:.35rem}.proj-desc{font-size:.83rem;color:var(--text3);line-height:1.6;margin-bottom:.85rem}
-.proj-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.85rem}.tag{font-size:.68rem;font-weight:600;padding:.2rem .55rem;border-radius:4px;letter-spacing:.02em}
-.t-blue{background:var(--blue-lt);color:var(--blue)}.t-teal{background:var(--teal-lt);color:var(--teal)}.t-green{background:var(--green-lt);color:var(--green)}.t-amber{background:var(--amber-lt);color:var(--amber)}.t-red{background:var(--red-lt);color:var(--red)}.t-purple{background:var(--purple-lt);color:var(--purple)}.t-navy{background:#e8ecf5;color:var(--navy)}
-.proj-meta{display:flex;gap:1rem;padding-top:.85rem;border-top:1px solid var(--border)}.proj-meta-item{font-size:.72rem;color:var(--text4);font-family:var(--mono)}
-.sidebar{display:flex;flex-direction:column;gap:1.5rem}.card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow-sm)}.card-title{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--text3);margin-bottom:1.1rem;padding-bottom:.75rem;border-bottom:1px solid var(--border)}
-.skill-group{margin-bottom:1rem}.skill-group:last-child{margin-bottom:0}.skill-group-name{font-size:.72rem;font-weight:700;color:var(--navy);margin-bottom:.4rem}.skill-list{display:flex;flex-wrap:wrap;gap:.3rem}.skill-chip{font-size:.7rem;font-weight:500;padding:.18rem .55rem;background:var(--bg3);border:1px solid var(--border2);border-radius:4px;color:var(--text2)}
-.timeline{position:relative}.timeline::before{content:'';position:absolute;left:7px;top:6px;bottom:0;width:1px;background:var(--border)}.tl-item{display:grid;grid-template-columns:16px 1fr;gap:.85rem;margin-bottom:1.25rem}.tl-item:last-child{margin-bottom:0}.tl-dot{width:15px;height:15px;border-radius:50%;border:2px solid var(--blue);background:var(--bg2);margin-top:3px;position:relative;z-index:1}.tl-dot.dim{border-color:var(--border2)}.tl-role{font-size:.82rem;font-weight:700;color:var(--navy)}.tl-company{font-size:.76rem;color:var(--blue);font-weight:500}.tl-date{font-size:.7rem;color:var(--text4);font-family:var(--mono);margin-top:.15rem}
-.contact-items{display:flex;flex-direction:column;gap:.6rem}.contact-item{display:flex;align-items:center;gap:.75rem;padding:.6rem .75rem;border-radius:8px;text-decoration:none;color:var(--text2);background:var(--bg3);border:1px solid var(--border);font-size:.8rem;transition:all .15s}.contact-item:hover{border-color:var(--blue);color:var(--blue);background:var(--blue-lt)}.contact-icon{font-size:1rem;width:20px;text-align:center}.contact-val{font-family:var(--mono);font-size:.7rem;color:var(--text3);margin-left:auto}
-.exp-card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow-sm);margin-bottom:1.25rem}.exp-card:last-child{margin-bottom:0}.exp-header{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:.5rem;margin-bottom:.85rem}.exp-role{font-weight:700;font-size:1rem;color:var(--navy)}.exp-company{font-size:.82rem;color:var(--blue);font-weight:600;margin-top:.1rem}.exp-date{font-family:var(--mono);font-size:.72rem;color:var(--text3);background:var(--bg3);padding:.25rem .65rem;border-radius:100px;white-space:nowrap}.exp-date.active{background:var(--blue-lt);color:var(--blue)}.exp-ul{list-style:none;display:flex;flex-direction:column;gap:.4rem}.exp-ul li{font-size:.83rem;color:var(--text2);padding-left:1rem;position:relative}.exp-ul li::before{position:absolute;left:0;font-size:.7rem;top:.15rem;content:'▸'}.exp-ul li.active::before{color:var(--blue)}.exp-ul li.past::before{color:var(--text4)}
-footer{background:var(--navy);color:rgba(255,255,255,.5);text-align:center;padding:2rem;font-size:.78rem}footer strong{color:rgba(255,255,255,.85)}
-.fade{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}.fade.in{opacity:1;transform:none}
-@media(max-width:900px){.hero-inner,.two-col{grid-template-columns:1fr}.hero-stats{grid-template-columns:repeat(2,1fr)}.nav-links{display:none}}
+:root{--bg:#0b0f14;--panel:#0f151c;--line:#1c2530;--text:#d7dee8;--hi:#f3f6fa;--mute:#a9b4c2;--dim:#7d8a9a;--ok:#3ddc84;--ok-text:#7ee2a8;--mono:ui-monospace,SFMono-Regular,"JetBrains Mono",Menlo,Consolas,monospace;--sans:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--ok-text);text-decoration:none}a:hover{color:#b6f5cf}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ok);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.mono{font-family:var(--mono)}
+header{position:sticky;top:0;z-index:5;background:rgba(11,15,20,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:var(--hi);font:500 14px var(--mono)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);animation:pulse 1.6s ease-in-out infinite alternate}
+@keyframes pulse{from{opacity:.35}to{opacity:1}}
+nav{display:flex;gap:24px;flex-wrap:wrap;font:14px var(--mono)}
+.hero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;padding:96px 0 56px;align-items:center}
+.status{font:14px var(--mono);color:var(--ok-text)}
+h1{margin:16px 0 20px;font-size:clamp(40px,6vw,72px);line-height:1.03;letter-spacing:-.02em;color:var(--hi);font-weight:700}
+h1 span{color:var(--dim)}
+.lead{margin:0;font-size:20px;color:var(--mute);max-width:600px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:14px 22px;border-radius:8px;font-weight:600;min-height:48px}
+.btn.primary{background:var(--ok);color:#06110a}.btn.primary:hover{background:#6be8a4;color:#06110a}
+.btn.ghost{border:1px solid #2a3644;color:var(--hi)}.btn.ghost:hover{border-color:var(--ok);color:var(--hi)}
+.term{background:var(--panel);border:1px solid var(--line);border-radius:12px;font:13px/1.8 var(--mono);overflow:hidden}
+.term .bar{display:flex;gap:6px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.term .bar i{width:10px;height:10px;border-radius:50%;background:#2a3644}
+.term pre{margin:0;padding:18px 20px;white-space:pre-wrap;font:inherit;color:var(--text)}
+.c{color:var(--dim)}.g{color:var(--ok)}.w{color:var(--hi)}
+section{padding:48px 0}
+.label{font:13px var(--mono);color:var(--dim);letter-spacing:.08em;text-transform:uppercase;margin:0 0 20px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:10px;color:var(--text)}
+a.card:hover{border-color:#2f5d45;color:var(--text)}
+.when{font:12px var(--mono);color:var(--dim)}.when.now{color:var(--ok)}
+.card h3{margin:0;font-size:20px;color:var(--hi);font-weight:600}
+.card p{margin:0;font-size:15px;color:var(--mute)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px 12px;flex-wrap:wrap}
+.repo{font:500 16px var(--mono);color:var(--hi);overflow-wrap:anywhere}
+.ok{font:11px var(--mono);color:var(--ok);border:1px solid #1f4d33;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.tags{font:12px var(--mono);color:var(--dim)}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.chips{display:flex;flex-wrap:wrap;gap:10px;font:14px var(--mono)}
+.chips span{border:1px solid var(--line);background:var(--panel);border-radius:6px;padding:8px 12px;color:#c3ccd8}
+.contact{margin:24px 0 64px;padding:40px;border:1px solid #1f4d33;border-radius:16px;background:#0d1a13;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.contact h2{margin:0 0 8px;font-size:32px;color:var(--hi)}
+.contact p{margin:0;color:var(--mute);font-size:17px}
+footer{border-top:1px solid var(--line);padding:24px 0;font:13px var(--mono);color:var(--dim)}
+@media (max-width:900px){.hero{grid-template-columns:1fr;padding-top:56px}.grid3,.grid2{grid-template-columns:1fr}.wrap{padding:0 20px}.contact{padding:28px}}
+@media (prefers-reduced-motion:reduce){.dot{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav>
-  <div class="nav-brand">
-    <div class="nav-avatar">RS</div>
-    <div><div class="nav-name">Raj Solanki</div><div class="nav-role">Senior DevOps &amp; SRE Engineer</div></div>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Back to top"><span class="dot" aria-hidden="true"></span>raj@sre:~$</a>
+    <nav aria-label="Sections"><a href="#work">./work</a><a href="#experience">./experience</a><a href="#stack">./stack</a><a href="#contact">./contact</a></nav>
   </div>
-  <div class="nav-links">
-    <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
-    <a href="https://github.com/Raj9914" target="_blank" class="nav-cta">GitHub &#8599;</a>
-  </div>
-</nav>
-<div class="hero">
-  <div class="hero-inner">
+</header>
+<main id="top" class="wrap">
+  <div class="hero">
     <div>
-      <div class="hero-eyebrow"><span class="hero-dot"></span> Open to Senior Roles &middot; Mumbai, India</div>
-      <h1>Raj <span>Solanki</span></h1>
-      <p class="hero-sub">Senior DevOps &amp; SRE Engineer with 7+ years architecting mission-critical infrastructure on AWS, GCP, and Azure. Kubernetes-first. IaC everything. Zero-downtime at scale.</p>
-      <div class="hero-badges">
-        <div class="hero-badge">&#x2388; CKA Certified</div>
-        <div class="hero-badge">&#x2601; AWS Solutions Architect</div>
-        <div class="hero-badge">&#x25C8; Terraform Associate</div>
-      </div>
-      <div class="hero-actions">
-        <a href="https://github.com/Raj9914" target="_blank" class="btn btn-white">&#x2B21; GitHub &mdash; Raj9914</a>
-        <a href="#projects" class="btn btn-outline-white">View Projects &#8595;</a>
-      </div>
+      <div class="status">● status: open to senior remote roles · Mumbai, India</div>
+      <h1>Raj Solanki<br><span>keeps production boring.</span></h1>
+      <p class="lead">Senior SRE &amp; DevOps engineer, 7+ years on GCP, AWS and Azure. I design, build and run production Kubernetes platforms: most recently 15+ microservices across three environments at 99.9%+ availability, for a healthcare platform that handles sensitive health data.</p>
+      <div class="cta"><a class="btn primary" href="#work">See the work</a><a class="btn ghost" href="#contact">Get in touch</a></div>
     </div>
-    <div class="hero-stats">
-      <div class="hero-stat"><div class="hero-stat-num">7+</div><div class="hero-stat-label">Years Exp.</div></div>
-      <div class="hero-stat"><div class="hero-stat-num">75+</div><div class="hero-stat-label">Pipelines Built</div></div>
-      <div class="hero-stat"><div class="hero-stat-num">100+</div><div class="hero-stat-label">Servers Managed</div></div>
-      <div class="hero-stat"><div class="hero-stat-num">~20%</div><div class="hero-stat-label">Cost Reduction</div></div>
-    </div>
-  </div>
-</div>
-<div class="certs-strip">
-  <div class="certs-inner">
-    <span class="certs-label">Certifications</span><div class="certs-divider"></div>
-    <div class="cert-pill">&#x2388; Certified Kubernetes Administrator (CKA)</div>
-    <div class="cert-pill">&#x2601; AWS Solutions Architect &ndash; Associate</div>
-    <div class="cert-pill">&#x25C8; HashiCorp Terraform Associate</div>
-  </div>
-</div>
-<div class="main">
-  <div class="two-col">
-    <div>
-      <div id="projects" class="fade"><div class="sec-eyebrow">Open Source &middot; github.com/Raj9914</div><div class="sec-title">Public <span>Projects</span></div></div>
-      <div class="projects-grid">
-        <div class="proj-card fade"><div class="proj-card-top"><div class="proj-icon-wrap ic-blue">&#x2388;</div><a href="https://github.com/Raj9914/k8s-production-blueprints" target="_blank" class="proj-gh-link">&#x2B21; k8s-production-blueprints</a></div><div class="proj-body"><div class="proj-name">k8s-production-blueprints</div><div class="proj-desc">Production-ready Kubernetes manifests and Helm charts: HPA v2, PDB, network policies, ArgoCD GitOps, Falco runtime security, GKE Autopilot configs.</div><div class="proj-tags"><span class="tag t-blue">Kubernetes</span><span class="tag t-teal">Helm</span><span class="tag t-amber">ArgoCD</span><span class="tag t-navy">GKE Autopilot</span><span class="tag t-red">Falco</span></div><div class="proj-meta"><span class="proj-meta-item">YAML</span><span class="proj-meta-item">Public</span><span class="proj-meta-item">MIT</span></div></div></div>
-        <div class="proj-card fade"><div class="proj-card-top"><div class="proj-icon-wrap ic-purple">&#x25C8;</div><a href="https://github.com/Raj9914/terraform-aws-infra-modules" target="_blank" class="proj-gh-link">&#x2B21; terraform-aws-infra-modules</a></div><div class="proj-body"><div class="proj-name">terraform-aws-infra-modules</div><div class="proj-desc">Modular Terraform IaC for AWS: VPC, EKS (spot+on-demand), RDS, S3, IAM with S3 remote state, DynamoDB locking, and enforced tagging policies.</div><div class="proj-tags"><span class="tag t-purple">Terraform</span><span class="tag t-amber">AWS</span><span class="tag t-blue">EKS</span><span class="tag t-red">Packer</span><span class="tag t-navy">HCL</span></div><div class="proj-meta"><span class="proj-meta-item">HCL</span><span class="proj-meta-item">Public</span><span class="proj-meta-item">MIT</span></div></div></div>
-        <div class="proj-card fade"><div class="proj-card-top"><div class="proj-icon-wrap ic-red">&#x27F3;</div><a href="https://github.com/Raj9914/jenkins-cicd-shared-library" target="_blank" class="proj-gh-link">&#x2B21; jenkins-cicd-shared-library</a></div><div class="proj-body"><div class="proj-name">jenkins-cicd-shared-library</div><div class="proj-desc">Shared Groovy library: Docker builds, SonarQube SAST with quality gate, Trivy CVE scanning, zero-downtime K8s rolling deploys, Slack notifications.</div><div class="proj-tags"><span class="tag t-red">Jenkins</span><span class="tag t-navy">Groovy</span><span class="tag t-green">SonarQube</span><span class="tag t-blue">Trivy</span><span class="tag t-amber">DevSecOps</span></div><div class="proj-meta"><span class="proj-meta-item">Groovy</span><span class="proj-meta-item">Public</span><span class="proj-meta-item">MIT</span></div></div></div>
-        <div class="proj-card fade"><div class="proj-card-top"><div class="proj-icon-wrap ic-teal">&#x25C9;</div><a href="https://github.com/Raj9914/observability-stack-setup" target="_blank" class="proj-gh-link">&#x2B21; observability-stack-setup</a></div><div class="proj-body"><div class="proj-name">observability-stack-setup</div><div class="proj-desc">Full-stack observability via Helm: Prometheus scrape configs, Grafana dashboards-as-code, ELK log aggregation, Alertmanager routing, SLI/SLO burn-rate alerts.</div><div class="proj-tags"><span class="tag t-amber">Prometheus</span><span class="tag t-teal">Grafana</span><span class="tag t-blue">ELK Stack</span><span class="tag t-red">Alertmanager</span><span class="tag t-green">SLO</span></div><div class="proj-meta"><span class="proj-meta-item">YAML</span><span class="proj-meta-item">Public</span><span class="proj-meta-item">MIT</span></div></div></div>
-        <div class="proj-card fade"><div class="proj-card-top"><div class="proj-icon-wrap ic-green">&#x21C4;</div><a href="https://github.com/Raj9914/argocd-gitops-platform" target="_blank" class="proj-gh-link">&#x2B21; argocd-gitops-platform</a></div><div class="proj-body"><div class="proj-name">argocd-gitops-platform</div><div class="proj-desc">Multi-cluster ArgoCD: App-of-Apps, ApplicationSets for dev&#x2192;staging&#x2192;prod promotion, team RBAC policies, SSO integration, Prometheus-triggered rollbacks.</div><div class="proj-tags"><span class="tag t-green">ArgoCD</span><span class="tag t-blue">GitOps</span><span class="tag t-navy">App-of-Apps</span><span class="tag t-amber">ApplicationSets</span><span class="tag t-purple">Multi-cluster</span></div><div class="proj-meta"><span class="proj-meta-item">YAML</span><span class="proj-meta-item">Public</span><span class="proj-meta-item">MIT</span></div></div></div>
-        <div class="proj-card fade"><div class="proj-card-top"><div class="proj-icon-wrap ic-amber">&#x26A1;</div><a href="https://github.com/Raj9914/k8s-chaos-load-testing" target="_blank" class="proj-gh-link">&#x2B21; k8s-chaos-load-testing</a></div><div class="proj-body"><div class="proj-name">k8s-chaos-load-testing</div><div class="proj-desc">Chaos engineering + load testing: k6 HTTP stress/spike tests, Chaos Mesh pod kill &amp; network delay experiments, OpenTelemetry tracing to validate SLO resilience.</div><div class="proj-tags"><span class="tag t-amber">k6</span><span class="tag t-red">Chaos Mesh</span><span class="tag t-teal">OpenTelemetry</span><span class="tag t-blue">Kubernetes</span><span class="tag t-green">Python</span></div><div class="proj-meta"><span class="proj-meta-item">JS / Python</span><span class="proj-meta-item">Public</span><span class="proj-meta-item">MIT</span></div></div></div>
-        <div class="proj-card fade"><div class="proj-card-top"><div class="proj-icon-wrap ic-red">&#x2B21;</div><a href="https://github.com/Raj9914/redis-cluster-docker-k8s" target="_blank" class="proj-gh-link">&#x2B21; redis-cluster-docker-k8s</a></div><div class="proj-body"><div class="proj-name">redis-cluster-docker-k8s</div><div class="proj-desc">Three-mode Redis: bare-metal standalone via systemd, Docker Compose cluster with Redis Sentinel HA failover, Kubernetes StatefulSet with PV and backup CronJobs.</div><div class="proj-tags"><span class="tag t-red">Redis</span><span class="tag t-teal">Docker Compose</span><span class="tag t-blue">Kubernetes</span><span class="tag t-amber">Sentinel HA</span><span class="tag t-green">StatefulSet</span></div><div class="proj-meta"><span class="proj-meta-item">Shell / YAML</span><span class="proj-meta-item">Public</span><span class="proj-meta-item">MIT</span></div></div></div>
-        <div class="proj-card fade"><div class="proj-card-top"><div class="proj-icon-wrap ic-green">&#x1F343;</div><a href="https://github.com/Raj9914/mongodb-cluster-docker-k8s" target="_blank" class="proj-gh-link">&#x2B21; mongodb-cluster-docker-k8s</a></div><div class="proj-body"><div class="proj-name">mongodb-cluster-docker-k8s</div><div class="proj-desc">Three-mode MongoDB: bare-metal standalone with systemd, Docker Compose Replica Set with keyfile auth &amp; init scripts, Kubernetes StatefulSet with PVC &amp; backup CronJobs.</div><div class="proj-tags"><span class="tag t-green">MongoDB</span><span class="tag t-teal">Docker Compose</span><span class="tag t-blue">Kubernetes</span><span class="tag t-navy">Replica Set</span><span class="tag t-amber">StatefulSet</span><span class="tag t-purple">PVC</span></div><div class="proj-meta"><span class="proj-meta-item">Shell / YAML</span><span class="proj-meta-item">Public</span><span class="proj-meta-item">MIT</span></div></div></div>
-      </div>
-      <div class="divider"></div>
-      <div id="experience" class="fade"><div class="sec-eyebrow">Career History</div><div class="sec-title">Work <span>Experience</span></div></div>
-      <div>
-        <div class="exp-card fade" style="border-left:3px solid var(--blue)"><div class="exp-header"><div><div class="exp-role">Senior SRE &amp; DevOps Engineer</div><div class="exp-company">Fluent Health &middot; Mumbai</div></div><span class="exp-date active">July 2025 &ndash; Present</span></div><ul class="exp-ul"><li class="active">GKE Autopilot infra with Terraform HCL reusable modules across multiple environments</li><li class="active">GitOps with ArgoCD &mdash; declarative deployments and automated rollback</li><li class="active">Runtime security via Falco and GCP Security Command Center (SCC)</li><li class="active">Centralized monitoring with Prometheus, Grafana, and Cloud Logging</li><li class="active">SLI/SLO definition and observability-driven deployment success tracking</li></ul></div>
-        <div class="exp-card fade" style="border-left:3px solid var(--border2)"><div class="exp-header"><div><div class="exp-role">Senior SRE &amp; DevOps Engineer</div><div class="exp-company">Logoinfosoft &middot; Mumbai</div></div><span class="exp-date">Nov 2021 &ndash; June 2025</span></div><ul class="exp-ul"><li class="past">Scalable infrastructure on GKE, ECS, EKS, and AKS for containerised workloads</li><li class="past">Ansible config management &mdash; 50% reduction in manual work across 100+ servers</li><li class="past">75+ CI/CD pipelines in Jenkins with Docker, SonarQube, Trivy, and Terraform</li><li class="past">~20% AWS &amp; Azure cost reduction via right-sizing and auto-scaling</li></ul></div>
-        <div class="exp-card fade" style="border-left:3px solid var(--border)"><div class="exp-header"><div><div class="exp-role">DevOps Engineer</div><div class="exp-company">Nascent &middot; Mumbai</div></div><span class="exp-date">Sep 2019 &ndash; Oct 2021</span></div><ul class="exp-ul"><li class="past">AWS provisioning (EC2, VPC, IAM, S3, RDS) and Docker staging environments</li><li class="past">Deployment and rollback scripts in Bash and Python</li><li class="past">Monitoring via CloudWatch, Zabbix, and custom alerting scripts</li></ul></div>
-      </div>
-    </div>
-    <div class="sidebar" id="skills">
-      <div class="card fade"><div class="card-title">Technical Skills</div>
-        <div class="skill-group"><div class="skill-group-name">Cloud Platforms</div><div class="skill-list"><span class="skill-chip">AWS</span><span class="skill-chip">GCP</span><span class="skill-chip">Azure</span><span class="skill-chip">Cloudflare</span></div></div>
-        <div class="skill-group"><div class="skill-group-name">Containers &amp; Orchestration</div><div class="skill-list"><span class="skill-chip">Kubernetes</span><span class="skill-chip">Docker</span><span class="skill-chip">Helm</span><span class="skill-chip">GKE</span><span class="skill-chip">EKS</span><span class="skill-chip">AKS</span></div></div>
-        <div class="skill-group"><div class="skill-group-name">IaC &amp; Config Mgmt</div><div class="skill-list"><span class="skill-chip">Terraform</span><span class="skill-chip">Packer</span><span class="skill-chip">Ansible</span></div></div>
-        <div class="skill-group"><div class="skill-group-name">CI/CD &amp; GitOps</div><div class="skill-list"><span class="skill-chip">Jenkins</span><span class="skill-chip">ArgoCD</span><span class="skill-chip">CodePipeline</span><span class="skill-chip">Azure DevOps</span></div></div>
-        <div class="skill-group"><div class="skill-group-name">Observability</div><div class="skill-list"><span class="skill-chip">Prometheus</span><span class="skill-chip">Grafana</span><span class="skill-chip">ELK Stack</span><span class="skill-chip">New Relic</span></div></div>
-        <div class="skill-group"><div class="skill-group-name">Databases &amp; Messaging</div><div class="skill-list"><span class="skill-chip">PostgreSQL</span><span class="skill-chip">MongoDB</span><span class="skill-chip">Redis</span><span class="skill-chip">Kafka</span><span class="skill-chip">ClickHouse</span></div></div>
-        <div class="skill-group"><div class="skill-group-name">Programming</div><div class="skill-list"><span class="skill-chip">Python</span><span class="skill-chip">Bash/Shell</span><span class="skill-chip">Groovy</span><span class="skill-chip">HCL</span></div></div>
-      </div>
-      <div class="card fade"><div class="card-title">Career Timeline</div><div class="timeline">
-        <div class="tl-item"><div class="tl-dot"></div><div><div class="tl-role">Sr. SRE &amp; DevOps Eng.</div><div class="tl-company">Fluent Health</div><div class="tl-date">Jul 2025 &ndash; Present</div></div></div>
-        <div class="tl-item"><div class="tl-dot"></div><div><div class="tl-role">Sr. SRE &amp; DevOps Eng.</div><div class="tl-company">Logoinfosoft</div><div class="tl-date">Nov 2021 &ndash; Jun 2025</div></div></div>
-        <div class="tl-item"><div class="tl-dot dim"></div><div><div class="tl-role">DevOps Engineer</div><div class="tl-company">Nascent</div><div class="tl-date">Sep 2019 &ndash; Oct 2021</div></div></div>
-        <div class="tl-item"><div class="tl-dot dim"></div><div><div class="tl-role">B.Sc. Computer Science</div><div class="tl-company">D.Y. Patil, Pune</div><div class="tl-date">2019</div></div></div>
-      </div></div>
-      <div class="card fade" id="contact"><div class="card-title">Contact</div><div class="contact-items">
-        <a href="mailto:raj.solanki9913@gmail.com" class="contact-item"><span class="contact-icon">&#x2709;</span><span>Email</span><span class="contact-val">raj.solanki9913@gmail</span></a>
-        <a href="https://github.com/Raj9914" target="_blank" class="contact-item"><span class="contact-icon">&#x2B21;</span><span>GitHub</span><span class="contact-val">Raj9914</span></a>
-        <a href="tel:+919594958143" class="contact-item"><span class="contact-icon">&#x260E;</span><span>Phone</span><span class="contact-val">+91-9594958143</span></a>
-        <a href="https://linkedin.com/in/Raj-Solanki" target="_blank" class="contact-item"><span class="contact-icon">in</span><span>LinkedIn</span><span class="contact-val">Raj-Solanki</span></a>
-      </div></div>
+    <div class="term" role="img" aria-label="Terminal summary of impact: 15 plus microservices at 99.9 percent availability, about 40 percent faster deployments, 100 percent of Kubernetes releases on GitOps, 75 plus pipelines, zero critical CVEs in production images, about 20 percent cloud cost cut, 50 percent less manual work across 100 plus servers. Certifications CKA, AWS Solutions Architect Associate, Terraform Associate.">
+      <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<pre aria-hidden="true"><span class="c">$ kubectl get engineer raj -o wide</span>
+<span class="w">NAME   ROLE            EXP    STATUS</span>
+<span class="w">raj    sr-sre/devops   7y+    </span><span class="g">Ready</span>
+
+<span class="c">$ ./impact --summary</span>
+<span class="g">99.9%+</span> availability, 15+ services
+<span class="g">~40%</span>   faster deploy lead time
+<span class="g">100%</span>   k8s releases on GitOps
+<span class="g">75+</span>    pipelines with security gates
+<span class="g">0</span>      critical CVEs in prod images
+<span class="g">~20%</span>   AWS + Azure cost cut
+<span class="g">50%</span>    less manual ops, 100+ servers
+
+<span class="c">$ cat certs.txt</span>
+CKA · AWS SA Associate · Terraform Associate</pre>
     </div>
   </div>
-</div>
-<footer><strong>Raj Solanki</strong> &middot; Senior DevOps &amp; SRE Engineer &middot; Mumbai, India<br><span style="font-size:.72rem;margin-top:.3rem;display:block">github.com/Raj9914</span></footer>
-<script>
-const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');obs.unobserve(x.target)}})},{threshold:.07,rootMargin:'0px 0px -30px 0px'});
-document.querySelectorAll('.fade').forEach(el=>obs.observe(el));
-</script>
+
+  <section id="work" aria-labelledby="work-h">
+    <h2 id="work-h" class="label">// Selected work</h2>
+    <div class="grid2">
+      <article class="card"><div class="row"><span class="repo">gke-autopilot-platform</span><span class="ok">● 99.9%+</span></div><p>Architected the production platform on GKE Autopilot, removing node-level operations, and scaled it to 15+ microservices and APIs across dev, staging and production.</p><div class="tags">gke autopilot · helm · workload identity</div></article>
+      <article class="card"><div class="row"><span class="repo">gitops-delivery</span><span class="ok">● −40% lead time</span></div><p>Deployment architecture on ArgoCD with Git as the source of truth for every environment. Rollback became a declarative, zero-touch operation instead of a manual recovery step.</p><div class="tags">argocd · gitops · automated rollback</div></article>
+      <article class="card"><div class="row"><span class="repo">ai-remediation-service</span><span class="ok">● approve in Slack</span></div><p>An in-house service that takes new Security Command Center findings and Prometheus alerts, works out a fix and opens a pull request, with a Slack message to approve or reject. It also right-sizes pods from two weeks of usage, which cuts GKE Autopilot spend directly.</p><div class="tags">scc · prometheus · llm · slack · cost</div></article>
+      <article class="card"><div class="row"><span class="repo">terraform-terramate</span><span class="ok">● change-based plans</span></div><p>Reusable multi-environment Terraform modules for every GCP project, organized into Terramate stacks. On each pull request, only the changed stacks are planned and posted for review, so runs are faster and surprise changes stay out of production.</p><div class="tags">terraform · terramate · ci plan previews</div></article>
+      <article class="card"><div class="row"><span class="repo">llm-infra-gcp</span><span class="ok">● running</span></div><p>GCP infrastructure for LLM and inference workloads: Vertex AI, Cloud Run and GPU workload orchestration on Kubernetes, plus agentic AI pipelines that remove toil from recurring platform tasks.</p><div class="tags">vertex ai · cloud run · gpu on k8s</div></article>
+      <article class="card"><div class="row"><span class="repo">health-data-compliance</span><span class="ok">● audit-ready</span></div><p>Platform controls for health-data compliance: encryption at rest and in transit, least-privilege access and audit logging in every GCP project; SAST/DAST in every pipeline, Falco runtime detection, compliance checks in Terraform and CI.</p><div class="tags">falco · scc · sast/dast · iam</div></article>
+      <article class="card"><div class="row"><span class="repo">observability-slos</span><span class="ok">● every service</span></div><p>Observability with Prometheus, Grafana, OpenTelemetry and Cloud Monitoring, and SLI/SLO dashboards that give every production service a measurable reliability target.</p><div class="tags">prometheus · grafana · otel · slo</div></article>
+      <article class="card"><div class="row"><span class="repo">multi-cloud-k8s</span><span class="ok">● millions of req</span></div><p>Resilient container platforms on GKE, EKS, AKS and ECS for production workloads serving millions of requests, with autoscaling and on-premises Kubernetes managed through Rancher.</p><div class="tags">gke · eks · aks · ecs · rancher</div></article>
+    </div>
+  </section>
+
+  <section id="experience" aria-labelledby="exp-h">
+    <h2 id="exp-h" class="label">// Incident-free timeline</h2>
+    <div class="grid3">
+      <article class="card"><div class="when now">Jul 2025 – now</div><h3>Fluent Health</h3><div class="tags">Senior SRE &amp; DevOps · Mumbai</div><p>Own production reliability end to end. GKE Autopilot platform, ArgoCD GitOps, Terraform + Terramate, LLM infrastructure, AI-driven remediation and right-sizing, SLOs, health-data compliance, Cloud SQL Proxy pattern and ClickHouse automation.</p></article>
+      <article class="card"><div class="when">Nov 2021 – Jun 2025</div><h3>Logoinfosoft</h3><div class="tags">Senior SRE &amp; DevOps · Mumbai</div><p>Multi-cloud platforms on GKE, EKS, AKS and ECS. Terraform framework from scratch across AWS, Azure and GCP. 75+ Jenkins pipelines, 100% GitOps releases, zero critical CVEs, ~20% cost cut, Ansible + Packer golden images for 100+ servers, on-prem to AWS migration, incident management and RCAs.</p></article>
+      <article class="card"><div class="when">Sep 2019 – Oct 2021</div><h3>Nascent</h3><div class="tags">DevOps Engineer · Mumbai</div><p>On-demand disposable staging environments on Docker and EC2; deploy and rollback automation; access governance across AWS, Jenkins and Bitbucket; on-call for production and the payment gateway, shifting traffic between CCAvenue and Paytm during incidents.</p></article>
+    </div>
+  </section>
+
+  <section id="stack" aria-labelledby="stack-h">
+    <h2 id="stack-h" class="label">// Stack</h2>
+    <div class="grid2">
+      <div class="card"><div class="when">cloud</div><p>GCP (GKE Autopilot, Cloud Run, Vertex AI, Cloud SQL, Pub/Sub, Cloud Armor, Security Command Center) · AWS (EC2, VPC, EKS, ECS, Lambda, RDS, CloudFormation) · Azure · Cloudflare</p></div>
+      <div class="card"><div class="when">platform &amp; delivery</div><p>Kubernetes (GKE, EKS, AKS), ECS, Docker, Helm, Rancher · Terraform, Terramate, Ansible, Packer · Jenkins shared libraries, Argo CD, Azure DevOps, CodePipeline</p></div>
+      <div class="card"><div class="when">reliability &amp; security</div><p>Prometheus, Alertmanager, Grafana, OpenTelemetry, ELK/EFK, Dynatrace, New Relic, PagerDuty · SonarQube, Trivy, Falco, SAST/DAST gates, audit logging</p></div>
+      <div class="card"><div class="when">data, ai &amp; code</div><p>PostgreSQL, MySQL, MongoDB, Redis, ClickHouse, Kafka, Pub/Sub · Vertex AI, LLM and GPU workloads on Kubernetes · Python (Boto3), Bash, Groovy</p></div>
+    </div>
+  </section>
+
+  <section id="certs" aria-labelledby="certs-h">
+    <h2 id="certs-h" class="label">// Certifications &amp; education</h2>
+    <div class="chips"><span>Certified Kubernetes Administrator (CKA) · CNCF</span><span>AWS Certified Solutions Architect – Associate</span><span>HashiCorp Certified: Terraform Associate</span><span>B.Sc. Computer Science · D. Y. Patil Institute of Technology, Pune · 2015–2019</span></div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-h">
+    <div><h2 id="contact-h">Need someone on call for your platform?</h2><p>Open to senior SRE, DevOps and platform roles. Remote from IST, overlapping EU mornings and US evenings.</p></div>
+    <div class="cta" style="margin-top:0"><a class="btn primary" href="mailto:raj.solanki9913@gmail.com?subject=Hello%20Raj">Email me</a><a class="btn ghost" href="https://www.linkedin.com/in/raj-b-solanki-93b5b521b">LinkedIn</a></div>
+  </section>
+</main>
+<footer><div class="wrap">Raj Solanki · Senior DevOps &amp; SRE Engineer · Mumbai, India · no trackers, no cookies</div></footer>
 </body>
 </html>
